@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1755271610291" clover="3.2.0">
+  <project timestamp="1755271610292" name="All files">
+    <metrics statements="48" coveredstatements="38" conditionals="12" coveredconditionals="11" methods="8" coveredmethods="7" elements="68" coveredelements="56" complexity="0" loc="48" ncloc="48" packages="1" files="2" classes="2"/>
+    <file name="demo.js" path="C:\Users\admin\Downloads\date-transform-assignment\src\demo.js">
+      <metrics statements="8" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="0"/>
+      <line num="1" count="0" type="stmt"/>
+      <line num="4" count="0" type="stmt"/>
+      <line num="14" count="0" type="stmt"/>
+      <line num="16" count="0" type="stmt"/>
+      <line num="23" count="0" type="stmt"/>
+      <line num="25" count="0" type="stmt"/>
+      <line num="28" count="0" type="stmt"/>
+      <line num="31" count="0" type="stmt"/>
+    </file>
+    <file name="solution.js" path="C:\Users\admin\Downloads\date-transform-assignment\src\solution.js">
+      <metrics statements="40" coveredstatements="38" conditionals="12" coveredconditionals="11" methods="7" coveredmethods="7"/>
+      <line num="2" count="5" type="stmt"/>
+      <line num="3" count="5" type="stmt"/>
+      <line num="4" count="5" type="stmt"/>
+      <line num="5" count="5" type="stmt"/>
+      <line num="6" count="5" type="stmt"/>
+      <line num="10" count="5" type="stmt"/>
+      <line num="22" count="5" type="stmt"/>
+      <line num="23" count="16" type="stmt"/>
+      <line num="24" count="16" type="stmt"/>
+      <line num="25" count="16" type="stmt"/>
+      <line num="26" count="16" type="stmt"/>
+      <line num="31" count="5" type="stmt"/>
+      <line num="32" count="35" type="stmt"/>
+      <line num="33" count="5" type="cond" truecount="2" falsecount="0"/>
+      <line num="34" count="2" type="stmt"/>
+      <line num="36" count="3" type="stmt"/>
+      <line num="37" count="3" type="stmt"/>
+      <line num="38" count="5" type="stmt"/>
+      <line num="39" count="5" type="stmt"/>
+      <line num="40" count="35" type="stmt"/>
+      <line num="41" count="35" type="cond" truecount="2" falsecount="0"/>
+      <line num="42" count="28" type="stmt"/>
+      <line num="44" count="7" type="stmt"/>
+      <line num="45" count="7" type="stmt"/>
+      <line num="46" count="7" type="cond" truecount="3" falsecount="1"/>
+      <line num="47" count="7" type="stmt"/>
+      <line num="48" count="7" type="stmt"/>
+      <line num="55" count="7" type="stmt"/>
+      <line num="56" count="10" type="stmt"/>
+      <line num="57" count="10" type="stmt"/>
+      <line num="58" count="10" type="cond" truecount="2" falsecount="0"/>
+      <line num="59" count="7" type="stmt"/>
+      <line num="62" count="0" type="stmt"/>
+      <line num="66" count="7" type="stmt"/>
+      <line num="67" count="12" type="stmt"/>
+      <line num="68" count="12" type="stmt"/>
+      <line num="69" count="12" type="cond" truecount="2" falsecount="0"/>
+      <line num="70" count="7" type="stmt"/>
+      <line num="73" count="0" type="stmt"/>
+      <line num="76" count="1" type="stmt"/>
+    </file>
+  </project>
+</coverage>
